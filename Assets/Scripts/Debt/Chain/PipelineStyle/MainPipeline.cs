@@ -1,0 +1,26 @@
+using UnityEngine;
+
+namespace Lucky38.Debt.Chain
+{
+
+public class MainPipeline : MonoBehaviour
+{ 
+    void Start()
+    {
+        var mechanic = new MechanicServiceHandler();
+        var detailer = new DetailerServiceHandler();
+        var wheels = new WheelSpecialistServiceHandler();
+        var qa = new QualityControlServiceHandler();
+
+        mechanic.SetNextServiceHandler(detailer)
+            .SetNextServiceHandler(wheels)
+            .SetNextServiceHandler(qa);
+
+        mechanic.Service(new CarKlient { Requirements = ServiceRequirements.Dirty |
+                   ServiceRequirements.EngineTune |
+                   ServiceRequirements.TestDrive |
+                   ServiceRequirements.WheelAlignment
+        });   
+    } 
+}
+}

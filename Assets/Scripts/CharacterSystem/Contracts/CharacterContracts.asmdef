@@ -1,0 +1,16 @@
+{
+    "name": "CharacterContracts",
+    "rootNamespace": "Lucky38.Character.Contracts",
+    "references": [
+        "UnitReact"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

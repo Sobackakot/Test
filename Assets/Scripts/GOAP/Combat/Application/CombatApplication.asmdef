@@ -1,0 +1,17 @@
+{
+    "name": "CombatApplication",
+    "rootNamespace": "Lucky38.Combat.Application",
+    "references": [
+        "CombatContracts",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

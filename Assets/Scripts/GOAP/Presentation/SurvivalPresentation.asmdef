@@ -1,0 +1,17 @@
+{
+    "name": "SurvivalPresentation",
+    "rootNamespace": "Lucky38.Survival.Presentation",
+    "references": [
+        "SurvivalContracts",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

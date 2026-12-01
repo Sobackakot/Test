@@ -1,0 +1,17 @@
+{
+    "name": "EnemyAIDomain",
+    "rootNamespace": "Lucky38.EnemyAI.Domain",
+    "references": [
+        "EnemyAIPureContracts",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

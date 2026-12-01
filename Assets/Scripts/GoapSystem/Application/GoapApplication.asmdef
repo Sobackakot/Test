@@ -1,0 +1,19 @@
+{
+    "name": "GoapApplication",
+    "rootNamespace": "Lucky38.Goap.Application",
+    "references": [
+        "GoapContracts",
+        "GoapDomain",
+        "UnitReact",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

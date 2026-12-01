@@ -1,0 +1,14 @@
+{
+    "name": "PoolCore",
+    "rootNamespace": "Lucky38.UnitReact.Pool",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

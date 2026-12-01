@@ -1,0 +1,18 @@
+{
+    "name": "SurvivalApplication",
+    "rootNamespace": "Lucky38.Survival.Application",
+    "references": [
+        "SurvivalContracts",
+        "SurvivalDomain",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

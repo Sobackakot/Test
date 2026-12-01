@@ -1,3 +1,6 @@
+using Lucky38.Goap.Application;
+using Lucky38.Goap.Domain;
+using Lucky38.Goap.Presentation;
 using UnityEngine;
 using Zenject;
 

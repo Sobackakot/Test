@@ -1,0 +1,17 @@
+{
+    "name": "EnemyAIContracts",
+    "rootNamespace": "Lucky38.EnemyAI.Contracts",
+    "references": [
+        "EnemyAIPureContracts",
+        "UnitReact"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

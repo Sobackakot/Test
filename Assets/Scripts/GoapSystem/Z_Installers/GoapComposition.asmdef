@@ -1,0 +1,21 @@
+{
+    "name": "GoapComposition",
+    "rootNamespace": "Lucky38.Goap.Installers",
+    "references": [
+        "GoapContracts",
+        "GoapDomain",
+        "GoapApplication",
+        "GoapPresentation",
+        "UnitReact",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

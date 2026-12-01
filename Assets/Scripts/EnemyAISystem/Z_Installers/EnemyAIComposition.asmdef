@@ -1,0 +1,23 @@
+{
+    "name": "EnemyAIComposition",
+    "rootNamespace": "Lucky38.EnemyAI.Installers",
+    "references": [
+        "EnemyAIPureContracts",
+        "EnemyAIContracts",
+        "EnemyAIDomain",
+        "EnemyAIInfrastructure",
+        "EnemyAIPresentation",
+        "EnemyAIApplication",
+        "UnitReact",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

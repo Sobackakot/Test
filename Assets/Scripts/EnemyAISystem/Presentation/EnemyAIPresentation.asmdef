@@ -1,0 +1,20 @@
+{
+    "name": "EnemyAIPresentation",
+    "rootNamespace": "Lucky38.EnemyAI.Presentation",
+    "references": [
+        "EnemyAIPureContracts",
+        "EnemyAIContracts",
+        "EnemyAIInfrastructure",
+        "UnitReact",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

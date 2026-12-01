@@ -1,0 +1,17 @@
+{
+    "name": "SurvivalInfrastructure",
+    "rootNamespace": "Lucky38.Survival.Infrastructure",
+    "references": [
+        "SurvivalContracts",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
